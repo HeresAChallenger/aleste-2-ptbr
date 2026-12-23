@@ -8,7 +8,7 @@ Use um dos [formulários](../../issues/new/choose). Um erro por relato facilita 
 
 ## Corrigir um texto
 
-As falas, as narrações e os créditos ficam em `ferramentas/textos.py`. Nas falas, `|` muda de linha. Não altere o número no começo da linha. As mensagens de troca de disco e os menus ficam em `ferramentas/monta.py`.
+As falas, as narrações e os créditos ficam em `ferramentas/textos.py`. Nas falas, `|` muda de linha. Não altere o número no começo da linha. As mensagens de troca de disco e os menus ficam em `ferramentas/monta.py`, e as legendas da tela de armas, em `ferramentas/armas.py`.
 
 ## Gerar os discos e os patches
 

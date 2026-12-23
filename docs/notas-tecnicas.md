@@ -14,6 +14,8 @@ Versões e defeitos conhecidos vêm de pesquisa pública de 2026-12-23. O resto 
 - Mensagens dos discos 2 e 3: 492Ah a 4A6Eh, rotina 6CF3h, letra da BIOS. Códigos 80h ou mais usam a tabela de acentos própria.
 - A mensagem 4958h ("Para pular a cena") não tem ponteiro: é lida logo depois da 492Ah.
 - D83Eh é a fase. Para testar o fim de fase: D83Eh = 4 ou 8, C6FDh = 0 e PC = 481Ah.
+- Tela de armas (beta 2, `armas.py`): folha de 256x256 pontos sem compressão no setor 192 dos discos 2 e 3; cada arma ocupa 40x64 pontos.
+- Letreiros da fase: sprites no setor 1288 ("CL/AREA" em +128, "GAME/OVER" em +192). "AREA" parece dividir letras com "CLEAR"; conferir antes de mudar.
 - Montagem: `python3 monta.py DISCO1 DISCO2 DISCO3 PASTA`.
 
 ## Versões existentes
@@ -34,4 +36,4 @@ Versões e defeitos conhecidos vêm de pesquisa pública de 2026-12-23. O resto 
 - A base de CRC32 (vampier.db) é para ROM; o Readme não menciona CRC para disquete. Não testado no aparelho.
 
 ## Falta
-Testar no MiSTer e jogar do começo ao fim. Em aberto: "AREA", "GAME OVER" e a tela de armas, que são desenhos.
+Testar no MiSTer e jogar do começo ao fim. Em aberto: "AREA" e "GAME OVER".

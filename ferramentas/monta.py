@@ -12,6 +12,7 @@ import tempfile
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
+import armas                                        # noqa: E402
 import fonte_8x8                                    # noqa: E402
 from fonte_6x13 import LETRAS                       # noqa: E402
 import textos as T                                  # noqa: E402
@@ -409,8 +410,10 @@ def main():
         if hashlib.sha1(d).hexdigest() != s:
             sys.exit("Disco diferente do esperado (sha1 %s, esperava %s)" % (hashlib.sha1(d).hexdigest(), s))
     disco1(discos[0])
-    jogo(discos[1])
-    jogo(discos[2])
+    for d in discos[1:]:
+        jogo(d)
+        i = armas.SETOR * 512
+        d[i:i + 32768] = armas.traduz(d[i:i + 32768])
     os.makedirs(sys.argv[4], exist_ok=True)
     for n, d in enumerate(discos, 1):
         assert len(d) == 737280

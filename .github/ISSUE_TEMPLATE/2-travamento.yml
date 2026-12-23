@@ -35,7 +35,7 @@ body:
     id: versao
     attributes:
       label: Versão da tradução
-      value: beta 1
+      value: beta 2
     validations:
       required: true
   - type: input
